@@ -1,6 +1,6 @@
 # Isotoxin
 
-Isotoxin is multiprotocol messenger.<br>
+Isotoxin is multiprotocol messenger for MS Windows.<br>
 Current protocols:
 - Tox (https://tox.chat)
 - Lan (Special serverless protocol for communication within the local network)

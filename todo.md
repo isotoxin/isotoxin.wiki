@@ -7,3 +7,5 @@ Features, not yet implemented:
 - contacts hashtags
 - spellchecker
 - video calls and desktop sharing
+- new message notification panel
+- incoming call accept panel (like skype)

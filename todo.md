@@ -9,3 +9,4 @@ Features, not yet implemented:
 - video calls and desktop sharing
 - new message notification panel
 - incoming call accept panel (like skype)
+- ui colors customization

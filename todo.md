@@ -1,6 +1,6 @@
 Features, not yet implemented:
 
-- sound notification customization (in progress)
+- autostart setting and start minimized
 - group audio
 - push-to-talk
 - paste image to conversation

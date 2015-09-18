@@ -1,7 +1,6 @@
 Features, not yet implemented:
 
 - autostart setting and start minimized
-- group audio
 - push-to-talk
 - paste image to conversation
 - contacts hashtags

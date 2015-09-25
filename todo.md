@@ -1,6 +1,5 @@
 Features, not yet implemented:
 
-- autostart setting and start minimized
 - push-to-talk
 - paste image to conversation
 - contacts hashtags
@@ -9,3 +8,4 @@ Features, not yet implemented:
 - new message notification panel
 - incoming call accept panel (like skype)
 - ui colors customization
+- installer

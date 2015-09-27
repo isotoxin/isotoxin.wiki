@@ -12,5 +12,5 @@ Isotoxin scans working directory on start and tries to open all *.data files as 
 * **/sounds** contains sounds<br>
 * **/themes** contains folders with GUI themes (one folder per theme)<br>
 
-### sounds
+### Sounds
 In settings dialog you can assign sounds, located in "sounds" folder to events, such incoming call and so on. To add sounds, you have to create folder "sounds" near isotoxin.exe and put wav|ogg|flac files into it. Another way - create zip archive (with .data extension) with /sounds/*.wav|ogg|flac files. Also, any subfolders allowed in "sounds" folder - Isotoxin will scan sounds folder tree.

@@ -1,5 +1,7 @@
 Features, not yet implemented:
 
+- full message search
+- import tox profile on first run
 - push-to-talk
 - paste image to conversation
 - contacts hashtags

@@ -1,12 +1,13 @@
 Automatic update system of Isotoxin uses folowing information to detect new version
 
 [begin]<br>
-`ver=0.2.376`<br>
-`url=https://github.com/Rotkaermota/Isotoxin/releases/download/0.2.376/isotoxin.0.2.376.zip`<br>
-`size=5775323`<br>
-`md5=DD7396ED4D45EC57ECF2910FE0B1B1DC`<br>
-`sign=8A6431612E98120F5048B0DF14D567BB0FA15252B4D68DEB589F09E1C23BAC20DEE5883DFC3B8A6C4E657036CD8DC16BE36EADE31710A464E310ACCD4502E407`<br>
+`ver=0.3.396`<br>
+`url=https://github.com/Rotkaermota/Isotoxin/releases/download/0.3.396/isotoxin.0.3.396.zip`<br>
+`size=5937087`<br>
+`md5=8DF1FBA792E5045C44B31AE6EEE49C2B`<br>
+`sign=07F1A8DF5C5721E148B0D58E423F632534BB2BE51F75609041028A91831F2E56B53F3C54E1683EE8BB0FEBC1F9A5922BDF4AD03A95738CF65EA8382EC638670D`<br>
 [end]<br>
+
 
 
 

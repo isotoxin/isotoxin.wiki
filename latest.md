@@ -1,4 +1,4 @@
-Automatic update system of Isotoxin uses folowing information to detect new version
+Automatic update system of Isotoxin uses following information to detect new version
 
 [begin]<br>
 `ver=0.4.467`<br>

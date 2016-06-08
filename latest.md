@@ -1,15 +1,16 @@
 Automatic update system of Isotoxin uses folowing information to detect new version
 
 [begin]<br>
-`ver=0.4.461`<br>
-`url=https://github.com/isotoxin/isotoxin/releases/download/0.4.461/isotoxin.0.4.461.zip`<br>
-`url-64=https://github.com/isotoxin/isotoxin/releases/download/0.4.461/isotoxin.0.4.461.amd64.zip`<br>
-`size=7648012`<br>
-`size-64=8638865`<br>
-`md5=2AB9E8EE30E03CEA7ECCF6183156F0B7`<br>
-`md5-64=27821C1744C14294F2609FA0A74AB7AF`<br>
-`sign=10C4E10B8A54010EF378B1A952C5FAC81658EF9A43351254863D13D6F0E1B12C1B554CD2AAEC6D5DC1151961BEC0CD39E9EE1D6B575E8A0DC91CB40E340ACE01`<br>
+`ver=0.4.467`<br>
+`url=https://github.com/isotoxin/isotoxin/releases/download/0.4.467/isotoxin.0.4.467.zip`<br>
+`url-64=https://github.com/isotoxin/isotoxin/releases/download/0.4.467/isotoxin.0.4.467.amd64.zip`<br>
+`size=7926542`<br>
+`size-64=9001846`<br>
+`md5=442EF6442B6663E23A39BDE2597CFC70`<br>
+`md5-64=6A5D455637A1D8A1BA65B03C65A5FE35`<br>
+`sign=A6489BE257F22628DFD3EED5FA5E6EFDFAFFF0EC98016E8D74C52F04789E5D637AA0E3EFCE618895AF42C8DC12FA9012A3D5C619171E8ED51410C6247A7E0808`<br>
 [end]<br>
+
 
 
 
